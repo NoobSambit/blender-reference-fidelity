@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Reference Fidelity"
+  short_description: "Verify 3D form against concepts at every build stage"
+  default_prompt: "Use $blender-reference-fidelity to build and verify this asset against the supplied concepts, part by part."
